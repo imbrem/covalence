@@ -547,7 +547,7 @@
       "title": "Cargo.lock",
       "status": "tracked",
       "path": "Cargo.lock",
-      "words": 7465,
+      "words": 7476,
       "updated": 0
     },
     {
@@ -745,7 +745,7 @@
       "title": "covalence-map.json",
       "status": "tracked",
       "path": "apps/covalence-map/static/covalence-map.json",
-      "words": 37889,
+      "words": 37898,
       "updated": 0
     },
     {
@@ -13498,7 +13498,7 @@
       "title": "Cargo.toml",
       "status": "tracked",
       "path": "crates/lib/sqlite/Cargo.toml",
-      "words": 12,
+      "words": 14,
       "updated": 0
     },
     {
@@ -13507,7 +13507,7 @@
       "title": "lib.rs",
       "status": "tracked",
       "path": "crates/lib/sqlite/src/lib.rs",
-      "words": 26,
+      "words": 35,
       "updated": 0
     },
     {
@@ -15991,7 +15991,7 @@
       "title": "covalence-map.json",
       "status": "tracked",
       "path": "docs/deps/covalence-map.json",
-      "words": 37889,
+      "words": 37898,
       "updated": 0
     },
     {
@@ -16108,7 +16108,7 @@
       "title": "todos.json",
       "status": "tracked",
       "path": "docs/todos/todos.json",
-      "words": 3839,
+      "words": 3849,
       "updated": 0
     },
     {
@@ -23695,6 +23695,15 @@
       "title": "sexpr.proper-list-proof-capability",
       "status": null,
       "path": "sexpr.proper-list-proof-capability",
+      "words": 0,
+      "updated": 0
+    },
+    {
+      "id": "todo:sqlite.vfs-wrapper",
+      "kind": "todo",
+      "title": "Replace this re-export with an audited Covalence VFS API.",
+      "status": "major",
+      "path": "crates/lib/sqlite/src/lib.rs",
       "words": 0,
       "updated": 0
     },

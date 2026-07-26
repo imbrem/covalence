@@ -1,5 +1,14 @@
 pub use rusqlite::{self, Connection, Error, params};
 
+/// Experimental support for implementing and registering SQLite virtual file
+/// systems.
+///
+/// This is intentionally a thin dependency seam while Covalence develops its
+/// own VFS policy and safe wrapper.
+// TODO(cov:sqlite.vfs-wrapper, major): Replace this re-export with an audited Covalence VFS API.
+#[cfg(feature = "vfs")]
+pub use sqlite_vfs as vfs;
+
 use std::path::Path;
 
 /// Open a SQLite connection at the given path with recommended settings:

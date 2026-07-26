@@ -6,6 +6,8 @@ edition = "2024"
 [features]
 default = ["bundled"]
 bundled = ["rusqlite/bundled"]
+vfs = ["dep:sqlite-vfs"]
 
 [dependencies]
 rusqlite = { version = "0.39" }
+sqlite-vfs = { version = "0.2", optional = true }
